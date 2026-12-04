@@ -5,9 +5,9 @@
   "version": "0.1.0",
   "author": "Joe Waithaka <joe@jkrafts.com>",
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.14.0",
-    "@supabase/supabase-js": "^2.119.2",
-    "autoprefixer": "^10.7.0",
+    "@anthropic-ai/sdk": "^1.15.0",
+    "@supabase/supabase-js": "^2.120.0",
+    "autoprefixer": "^10.7.1",
     "gatsby": "^5.4.14",
     "gatsby-plugin-google-fonts": "^1.0.1",
     "gatsby-plugin-image": "^3.14.0",
